@@ -1,3 +1,6 @@
+# Write a function named has_duplicates(numbers) that returns True 
+# if any number appears more than once and False otherwise.
+
 def has_duplicates(numbers):
     seen = []
 
