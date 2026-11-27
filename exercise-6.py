@@ -1,3 +1,7 @@
+# Write a function named find_number(numbers, target) that searches for target.
+# Return its index if it exists. Return -1 if it does not exist.
+# If the target appears more than once, return the index of its first occurrence.
+
 def find_number(numbers, target):
     for i in range(len(numbers)):
         if numbers[i] == target:
