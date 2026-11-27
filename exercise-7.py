@@ -1,3 +1,5 @@
+# Write a function named reverse_list(items) that returns the elements of a list in reverse order.
+
 def reverse_list(items):
     result = []
 
