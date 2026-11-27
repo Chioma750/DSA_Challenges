@@ -1,3 +1,5 @@
+# Write a function named count_even(numbers) that returns how many even numbers are in a list.
+
 def count_occurrences(numbers, target):
     counter = 0
 
