@@ -1,3 +1,7 @@
+# Write a function named first_duplicate(numbers) that returns the first
+# number that appears more than once while moving from left to right.
+# Return None if there are no duplicates.
+
 def first_duplicate(numbers):
     seen = []
 
