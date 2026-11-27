@@ -1,3 +1,5 @@
+# Write a function named list_sum(numbers) that calculates and returns the total of all numbers in a list.
+
 def list_sum(numbers):
     total = 0
 
