@@ -1,4 +1,5 @@
-# Write a function named find_smallest(numbers) that returns the smallest number in a list.
+# Write a function named find_smallest(numbers) that returns the 
+# smallest number in a list.
 
 def find_smallest(numbers):
     if numbers == []:
