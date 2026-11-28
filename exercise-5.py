@@ -1,4 +1,5 @@
-# Write a function named count_occurrences(numbers, target) that returns how many times target appears in the list.
+# Write a function named count_occurrences(numbers, target) 
+# that returns how many times target appears in the list.
 
 def count_occurrences(numbers, target):
     counter = 0
